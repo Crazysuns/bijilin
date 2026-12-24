@@ -1,0 +1,62 @@
+{
+  "name": "bijilin",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "比机林 · 3C 数码产品参数对比",
+  "scripts": {
+    "dev": "vite --port 5180",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --port 5180",
+    "dev:electron": "cross-env VITE_DEV_SERVER_URL=http://localhost:5180 electron .",
+    "build:electron": "npm run build && electron-builder --win"
+  },
+  "main": "electron/main.js",
+  "author": "比机林",
+  "dependencies": {
+    "dexie": "^4.2.0",
+    "html-to-image": "^1.11.13",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "cross-env": "^7.0.3",
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8",
+    "simple-icons": "^16.38.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.9",
+    "vue-tsc": "^3.1.1"
+  },
+  "build": {
+    "appId": "com.bijilin.app",
+    "productName": "比机林",
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist-pkg"
+    },
+    "asar": true,
+    "win": {
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false,
+      "signingHashAlgorithms": [],
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "比机林",
+      "uninstallDisplayName": "比机林"
+    }
+  }
+}

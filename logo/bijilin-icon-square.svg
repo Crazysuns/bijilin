@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="1024" height="1024" role="img" aria-label="比机林">
+  <title>比机林 图标（方角）</title>
+  <desc>满幅方角版本，重叠区精确提亮，适用于 Android 自适应图标与应用市场素材。</desc>
+  <defs>
+    <clipPath id="clipLeft">
+      <rect x="22" y="30" width="58" height="58" rx="15"/>
+    </clipPath>
+  </defs>
+  <rect width="120" height="120" fill="#eef2f7"/>
+  <g fill="#000" opacity="0.10">
+    <rect x="25" y="35" width="58" height="58" rx="15"/>
+    <rect x="43" y="35" width="58" height="58" rx="15"/>
+  </g>
+  <rect x="22" y="30" width="58" height="58" rx="15" fill="#4f46e5"/>
+  <rect x="40" y="30" width="58" height="58" rx="15" fill="#f59e0b"/>
+  <g clip-path="url(#clipLeft)">
+    <rect x="40" y="30" width="58" height="58" rx="15" fill="#ffffff" opacity="0.20"/>
+  </g>
+</svg>

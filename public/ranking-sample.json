@@ -1,0 +1,9 @@
+{
+  "phone": [
+    { "name": "示例 SoC A", "node": "3nm", "single": 3900, "multi": 9700, "device": "示例机型" },
+    { "name": "示例 SoC B", "node": "4nm", "single": 3000, "multi": 8000, "device": "示例机型" }
+  ],
+  "laptop": [
+    { "name": "示例 CPU A", "node": "3nm", "single": 3800, "multi": 22000, "device": "示例笔记本" }
+  ]
+}
